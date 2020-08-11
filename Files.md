@@ -4,5 +4,5 @@
 - main file
 - contains class `Yenigma`
 
-## [[\_\_init\_\_.pylorem ispum]]
+## [[\_\_init\_\_.py]]
 - imports required classes and files
