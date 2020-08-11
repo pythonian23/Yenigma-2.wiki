@@ -4,5 +4,5 @@
 - main file
 - contains class `Yenigma`
 
-## [[__init__.py]]
+## [[\__init__.py]]
 - imports required classes and files
