@@ -1,1 +1,3 @@
-## [[yenigma.py]]
+# [[yenigma.py]]
+- main file
+- contains class `Yenigma`
