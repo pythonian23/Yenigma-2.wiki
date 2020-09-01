@@ -1,7 +1,7 @@
 # Classes
 
 ## Yenigma
-- imports `warnings`, `Union` from `typing`, and [randomish](randomish.py.md)
+- imports `warnings`, `Union` from `typing`, and [`randomish`](randomish.py.md)
 ### `__init__(self)`
  - init method for Yenigma
  - sets a default set of rotors
