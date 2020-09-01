@@ -3,16 +3,18 @@
 ## Yenigma
 - imports `warnings`, `Union` from `typing`, and [`randomish`](randomish.py)
 ### Table of Contents
+
 | method                            | description                                                               |
 |----------------------------------:|:--------------------------------------------------------------------------|
-| [`__init__`](#init)               |
-| [`set_base`](#set_base)           |
-| [`create_rotors`](#create_rotors) |
-| [`create_rotor`](#create_rotor)   |
-| [`rotor_f`](#rotor_f)             |
-| [`rotor_b`](#rotor_b)             |
-| [`reflect`](#reflect)             |
-| [`rotate`](#rotate)               |
+| [`__init__`](#init)               | init method for Yenigma                                                   |
+| [`set_base`](#set_base)           | creates a basic set                                                       |
+| [`create_rotors`](#create_rotors) | creates a set of rotors                                                   |
+| [`create_rotor`](#create_rotor)   | creates a singular rotor                                                  |
+| [`rotor_f`](#rotor_f)             | returns a value through the rotor                                         |
+| [`rotor_b`](#rotor_b)             | reverse direction of `rotor_f`                                            |
+| [`reflect`](#reflect)             | returns a value through the reflector                                     |
+| [`rotate`](#rotate)               | rotates a rotor                                                           |
+
 ### `__init__(self)`<a id="init"></a>
  - init method for Yenigma
  - sets a default set of rotors
